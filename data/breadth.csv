@@ -1,0 +1,81 @@
+date,universe,above_ema20,mr20,u2,d2,u4,d4,w20,label,reason
+2026-08-24,,,51.4,77,49,,,9,"Swing on, reduced size","Normal day, MR20 at 51 (above 50)"
+2026-08-25,,,52.47,68,36,,,6,"Swing on, reduced size","Normal day, MR20 at 52 (above 50)"
+2026-08-26,,,53.48,110,34,,,3,"Swing on, reduced size","Normal day, MR20 at 53 (above 50)"
+2026-08-27,,,50.56,53,77,,,2,"Chop, day trade","MR20 at 51 and sliding, W20 only 2 (below 5)"
+2026-08-28,,,50.73,116,28,,,5,"Swing on, reduced size","Normal day, MR20 at 51 (above 50)"
+2026-08-31,,,49.55,116,142,,,2,"Chop, day trade","MR20 at 50 and sliding, W20 only 2 (below 5)"
+2026-09-01,,,41.96,59,74,,,6,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-09-02,,,38.06,67,59,,,4,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-09-03,,,43.59,132,20,,,8,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-09-04,,,45.77,105,36,,,2,"Swing on, reduced size","MR20 at 46 and rising, no thrust yet"
+2026-09-07,,,42.76,105,66,,,9,"Chop, day trade","MR20 at 43, no clear signal"
+2026-09-08,,,43.72,105,27,,,11,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-09-09,,,42.83,70,70,,,10,"Chop, day trade",MR20 changed direction 4 times in 5 days
+2026-09-10,,,42.6,76,38,,,7,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-09-11,,,38.93,73,72,,,9,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-09-15,,,21.13,39,296,,,5,"Too bearish, wait for reversal",MR20 at 21 and falling. No longs. Trigger to watch: MR20 turns up with 150+ stocks up 2%
+2026-09-16,,,21.53,80,69,,,6,"Swing on, reduced size","MR20 turned up after 4 down days but the up count is weak (78, 150+ needed)"
+2026-09-17,,,28.18,115,16,,,4,"Swing on, reduced size","MR20 at 28 and rising, no thrust yet"
+2026-09-18,,,43.27,258,34,,,6,Swing on,Up-thrust: 251 stocks up 2%+ on volume (250+ needed)
+2026-09-21,,,43.6,108,26,,,4,"Swing on, reduced size","MR20 at 44 and rising, no thrust yet"
+2026-09-22,,,43.82,111,48,,,10,"Swing on, reduced size",MR20 up 5 days in a row: streaks this long continue under half the time
+2026-09-23,,,51.27,162,11,,,20,"Swing on, reduced size",MR20 up 6 days in a row: streaks this long continue under half the time
+2026-09-24,,,38.37,29,116,,,9,"Chop, day trade",MR20 dipped after 6 up days and W20 is only 9 (below 15)
+2026-09-25,,,38.15,75,22,,,11,"Chop, day trade","MR20 at 38, no clear signal"
+2026-09-28,,,27.89,27,226,,,2,"Too bearish, wait for reversal",MR20 at 28 and falling. No longs. Trigger to watch: MR20 turns up with 150+ stocks up 2%
+2026-09-29,,,29.52,121,111,,,6,"Swing on, reduced size","MR20 turned up after 3 down days but the up count is weak (118, 150+ needed)"
+2026-09-30,,,28.9,93,51,,,4,"Too bearish, wait for reversal",MR20 at 29 and falling. No longs. Trigger to watch: MR20 turns up with 150+ stocks up 2%
+2026-10-01,,,23.46,51,186,,,4,"Too bearish, wait for reversal",MR20 at 23 and falling. No longs. Trigger to watch: MR20 turns up with 150+ stocks up 2%
+2026-10-05,,,25.55,92,43,,,6,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-10-06,,,36.18,206,10,,,14,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-10-07,,,37.94,94,59,,,12,"Swing on, reduced size","MR20 at 38 and rising, no thrust yet"
+2026-10-08,,,21.38,14,358,,,5,"Too bearish, wait for reversal",MR20 at 21 and falling. No longs. Trigger to watch: MR20 turns up with 150+ stocks up 2%
+2026-10-09,,,25.55,105,22,,,8,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-10-12,,,29.82,128,29,,,7,"Swing on, reduced size","MR20 at 30 and rising, no thrust yet"
+2026-10-13,,,35.35,118,43,,,4,"Swing on, reduced size","MR20 at 35 and rising, no thrust yet"
+2026-10-14,,,39.08,125,39,,,4,"Swing on, reduced size","MR20 at 39 and rising, no thrust yet"
+2026-10-15,,,31.5,52,135,,,4,"Too bearish, wait for reversal",MR20 at 32 and falling. No longs. Trigger to watch: MR20 turns up with 150+ stocks up 2%
+2026-10-16,,,36.44,105,34,,,4,"Swing on, reduced size","MR20 at 36 and rising, no thrust yet"
+2026-10-19,,,25.44,28,160,,,6,"Too bearish, wait for reversal",MR20 at 25 and falling. No longs. Trigger to watch: MR20 turns up with 150+ stocks up 2%
+2026-10-21,,,14.79,20,368,,,3,"Too bearish, wait for reversal",MR20 at 15 and falling. No longs. Trigger to watch: MR20 turns up with 150+ stocks up 2%
+2026-10-22,,,14.35,29,110,,,3,"Too bearish, wait for reversal",MR20 at 14 and falling. No longs. Trigger to watch: MR20 turns up with 150+ stocks up 2%
+2026-10-23,,,10.03,27,392,,,2,"Too bearish, wait for reversal",MR20 at 10 and falling. No longs. Trigger to watch: MR20 turns up with 150+ stocks up 2%
+2026-10-26,,,13.63,84,43,,,3,"Swing on, reduced size","MR20 turned up after 4 down days but the up count is weak (82, 150+ needed)"
+2026-10-27,,,22.9,191,24,,,3,"Swing on, reduced size","MR20 at 23 and rising, no thrust yet"
+2026-10-28,,,24.59,97,38,,,4,"Swing on, reduced size","MR20 at 25 and rising, no thrust yet"
+2026-10-29,,,30.47,165,41,,,5,"Swing on, reduced size","MR20 at 30 and rising, no thrust yet"
+2026-10-30,,,25.08,46,252,,,8,"Too bearish, wait for reversal",MR20 at 25 and falling. No longs. Trigger to watch: MR20 turns up with 150+ stocks up 2%
+2026-11-02,,,35.61,231,41,,,9,"Swing on, reduced size","MR20 at 36 and rising, no thrust yet"
+2026-11-03,,,43.01,152,59,,,2,"Swing on, reduced size","MR20 at 43 and rising, no thrust yet"
+2026-11-04,,,61.04,322,27,,,10,Swing on,Up-thrust: 313 stocks up 2%+ on volume (250+ needed)
+2026-11-05,,,68.83,269,49,,,14,Swing on,Up-thrust: 261 stocks up 2%+ on volume (250+ needed)
+2026-11-06,,,59.85,67,97,,,17,Swing on,MR20 dipped after 4 up days but W20 is 17 (15+): a pause
+2026-11-08,,,69.37,17,3,,,12,"Swing on, reduced size","Normal day, MR20 at 69 (above 50)"
+2026-11-09,,,66.02,118,145,,,12,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-11-11,,,74.57,253,28,,,6,"Chop, day trade",MR20 changed direction 4 times in 5 days
+2026-11-12,,,77.06,128,37,,,5,"Chop, day trade",MR20 changed direction 4 times in 5 days
+2026-11-13,,,71.43,72,57,,,4,"Chop, day trade",MR20 changed direction 4 times in 5 days
+2026-11-16,,,61.15,70,137,,,8,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-11-17,,,60.39,108,46,,,8,"Swing on, reduced size","Normal day, MR20 at 60 (above 50)"
+2026-11-18,,,53.25,41,114,,,3,"Swing on, reduced size","Normal day, MR20 at 53 (above 50)"
+2026-11-19,,,56.39,140,26,,,1,"Swing on, reduced size","MR20 turned up after 4 down days but the up count is weak (136, 150+ needed)"
+2026-11-20,,,53.68,75,132,,,1,"Chop, day trade","MR20 at 54 and sliding, W20 only 1 (below 5)"
+2026-11-23,,,47.84,56,106,,,1,"Chop, day trade","MR20 at 48 and sliding, W20 only 1 (below 5)"
+2026-11-25,,,46.86,105,116,,,4,"Chop, day trade","MR20 at 47, no clear signal"
+2026-11-26,,,48.16,109,45,,,6,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-11-27,,,52.59,131,33,,,4,"Swing on, reduced size","Normal day, MR20 at 53 (above 50)"
+2026-11-30,,,57.02,206,60,,,4,"Swing on, reduced size","Normal day, MR20 at 57 (above 50)"
+2026-12-01,,,61.34,113,32,,,10,"Swing on, reduced size","Normal day, MR20 at 61 (above 50)"
+2026-12-02,,,54.75,67,64,,,11,"Chop, day trade",MR20 dipped after 4 up days and W20 is only 11 (below 15)
+2026-12-03,,,54.8,120,49,,,8,"Swing on, reduced size","Normal day, MR20 at 55 (above 50)"
+2026-12-04,,,54.8,102,65,,,8,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-12-07,,,57.71,149,28,,,8,"Chop, day trade",MR20 changed direction 4 times in 5 days
+2026-12-08,,,59.44,116,28,,,8,"Chop, day trade",MR20 changed direction 4 times in 5 days
+2026-12-09,,,58.68,117,33,,,11,"Chop, day trade",MR20 changed direction 4 times in 5 days
+2026-12-10,,,53.18,70,70,,,10,"Chop, day trade",MR20 changed direction 3 times in 5 days
+2026-12-11,,,51.94,69,65,,,7,"Swing on, reduced size","Normal day, MR20 at 52 (above 50)"
+2026-12-14,,,51.84,110,85,,,6,"Swing on, reduced size","Normal day, MR20 at 52 (above 50)"
+2026-12-15,,,48.92,96,77,,,4,"Chop, day trade","MR20 at 49, no clear signal"
+2026-12-16,,,44.6,64,85,,,7,"Chop, day trade","MR20 at 45, no clear signal"
+2026-12-17,,,46.98,132,42,,,7,"Swing on, reduced size","MR20 turned up after 6 down days but the up count is weak (128, 150+ needed)"
